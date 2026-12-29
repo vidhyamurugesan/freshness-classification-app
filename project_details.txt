@@ -1,0 +1,33 @@
+Project Title: FreshSense AI 
+
+Developed by: Vidhya Murugesan (IT)
+
+Project Description:
+FreshSense AI is a machine learning project that predicts whether a fruit or vegetable is Fresh or Not Fresh. The user enters simple details about an item, such as its wrinkles, dark spots and mold, and the app shows the result. It can also sort 100 items at once into fresh and not fresh. The project is built as a Flask web application and hosted on Render, so anyone can try it online.
+
+Problem Statement:
+Many shops still check fruits and vegetables by hand. This is slow, people get tired and mistakes happen. As a result, good food goes to waste and spoiled food can reach customers.
+
+Proposed Solution:
+The project uses a trained machine learning model to check freshness in the same way every time. The data is cleaned first, SelectKBest picks the most useful features, and a Support Vector Machine (SVM) classifies each item. The model is about 92% accurate. It is trained on synthetic data, and the next step is deep learning with real photos.
+
+Input Features:
+
+Wrinkle score (0 to 10)
+Dark spots (%)
+Mold (%)
+Edge smoothness (0 to 1)
+Surface texture (such as Smooth, Bumpy or Wrinkled)
+
+Target Label:
+Freshness: Fresh or Not Fresh
+
+Technologies Used:
+Python, Pandas, Scikit-learn, SelectKBest (chi-square), Support Vector Machine (SVM), Flask, Render (deployment), Jupyter Notebook
+
+LinkedIn Link: https://www.linkedin.com/in/vidhya-murugesan-289724199/
+
+Live Demo Link: https://freshness-classification-app.onrender.com/
+
+GitHub Link: https://github.com/vidhyamurugesan
+

@@ -1,4 +1,4 @@
-# FreshSense AI
+# FreshSense AI – ML-Based Fruit and Vegetable Quality Assessment
 
 A web page that sorts fruits and vegetables into fresh and not fresh, using my trained SVM model.
 

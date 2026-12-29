@@ -1,4 +1,4 @@
-Project Title: FreshSense AI 
+Project Title: FreshSense AI – ML-Based Fruit and Vegetable Quality Assessment
 
 Developed by: Vidhya Murugesan (IT)
 
